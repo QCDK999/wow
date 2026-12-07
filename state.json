@@ -11,7 +11,7 @@
     "available_sent_at": null,
     "first_seen_at": "2026-12-03T20:14:34+00:00",
     "last_positive": {
-      "at": "2026-12-07T12:20:38+00:00",
+      "at": "2026-12-07T14:36:13+00:00",
       "evidence": [
         "productinfo=有货",
         "jsonld=有货",
@@ -41,7 +41,7 @@
     "last_kind": null,
     "last_reason": null
   },
-  "last_check_at": "2026-12-07T12:20:38+00:00",
+  "last_check_at": "2026-12-07T14:36:13+00:00",
   "last_evidence": [
     "productinfo=有货",
     "jsonld=有货",
@@ -50,7 +50,7 @@
     "datalayer=有货",
     "购物袋验证未通过: TimeoutError: Locator.click: Timeout 10000ms exceeded."
   ],
-  "last_ok_check_at": "2026-12-07T12:20:38+00:00",
+  "last_ok_check_at": "2026-12-07T14:36:13+00:00",
   "last_status": "POSSIBLY_AVAILABLE",
   "pending": {},
   "schema": 2
