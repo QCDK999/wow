@@ -11,17 +11,17 @@
     "available_sent_at": null,
     "first_seen_at": "2026-12-10T15:03:23+00:00",
     "last_positive": {
-      "at": "2026-12-10T16:52:50+00:00",
+      "at": "2026-12-10T18:41:03+00:00",
       "evidence": [
         "productinfo=有货",
-        "jsonld=无货",
+        "jsonld=有货",
         "cta=有货",
         "button=有货",
-        "datalayer=无货",
-        "信号不一致或不完整，需人工确认"
+        "datalayer=有货",
+        "购物袋验证未通过: TimeoutError: Locator.click: Timeout 10000ms exceeded."
       ],
       "status": "POSSIBLY_AVAILABLE",
-      "strength": "weak"
+      "strength": "strong"
     },
     "possibly_sent": [
       "2026-12-10T15:03:26+00:00"
@@ -36,17 +36,22 @@
     "last_kind": null,
     "last_reason": null
   },
-  "last_check_at": "2026-12-10T16:52:50+00:00",
+  "last_check_at": "2026-12-10T18:41:03+00:00",
   "last_evidence": [
     "productinfo=有货",
-    "jsonld=无货",
+    "jsonld=有货",
     "cta=有货",
     "button=有货",
-    "datalayer=无货",
-    "信号不一致或不完整，需人工确认"
+    "datalayer=有货",
+    "购物袋验证未通过: TimeoutError: Locator.click: Timeout 10000ms exceeded."
   ],
-  "last_ok_check_at": "2026-12-10T16:52:50+00:00",
+  "last_ok_check_at": "2026-12-10T18:41:03+00:00",
   "last_status": "POSSIBLY_AVAILABLE",
-  "pending": {},
+  "pending": {
+    "POSSIBLY_AVAILABLE": {
+      "claimed_at": "2026-12-10T18:41:03+00:00",
+      "run_id": "48618908470"
+    }
+  },
   "schema": 2
 }
