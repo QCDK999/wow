@@ -3,7 +3,7 @@
     "last_error": null,
     "last_error_at": null,
     "last_kind": "POSSIBLY_AVAILABLE",
-    "last_sent_at": "2026-12-11T02:59:31+00:00",
+    "last_sent_at": "2026-12-12T03:45:12+00:00",
     "last_test_error_at": null,
     "last_test_ok_at": "2026-11-20T04:53:30+00:00"
   },
@@ -26,7 +26,8 @@
     "possibly_sent": [
       "2026-12-10T15:03:26+00:00",
       "2026-12-10T18:41:07+00:00",
-      "2026-12-11T02:59:31+00:00"
+      "2026-12-11T02:59:31+00:00",
+      "2026-12-12T03:45:12+00:00"
     ],
     "possibly_strength": "strong"
   },
@@ -49,11 +50,6 @@
   ],
   "last_ok_check_at": "2026-12-12T03:45:09+00:00",
   "last_status": "POSSIBLY_AVAILABLE",
-  "pending": {
-    "POSSIBLY_AVAILABLE": {
-      "claimed_at": "2026-12-12T03:45:09+00:00",
-      "run_id": "48926809405"
-    }
-  },
+  "pending": {},
   "schema": 2
 }
