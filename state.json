@@ -9,29 +9,10 @@
   },
   "episode": {
     "available_sent_at": null,
-    "first_seen_at": "2026-12-10T15:03:23+00:00",
-    "last_positive": {
-      "at": "2026-12-15T09:18:09+00:00",
-      "evidence": [
-        "productinfo=无货",
-        "jsonld=有货",
-        "cta=无货",
-        "button=无货",
-        "datalayer=有货",
-        "信号不一致或不完整，需人工确认"
-      ],
-      "status": "POSSIBLY_AVAILABLE",
-      "strength": "weak"
-    },
-    "possibly_sent": [
-      "2026-12-10T15:03:26+00:00",
-      "2026-12-10T18:41:07+00:00",
-      "2026-12-11T02:59:31+00:00",
-      "2026-12-12T03:45:12+00:00",
-      "2026-12-13T05:09:47+00:00",
-      "2026-12-14T06:07:32+00:00"
-    ],
-    "possibly_strength": "strong"
+    "first_seen_at": null,
+    "last_positive": null,
+    "possibly_sent": [],
+    "possibly_strength": null
   },
   "health": {
     "alert_active": false,
@@ -41,17 +22,16 @@
     "last_kind": null,
     "last_reason": null
   },
-  "last_check_at": "2026-12-15T09:18:09+00:00",
+  "last_check_at": "2026-12-15T11:52:32+00:00",
   "last_evidence": [
     "productinfo=无货",
-    "jsonld=有货",
+    "jsonld=无货",
     "cta=无货",
     "button=无货",
-    "datalayer=有货",
-    "信号不一致或不完整，需人工确认"
+    "datalayer=无货"
   ],
-  "last_ok_check_at": "2026-12-15T09:18:09+00:00",
-  "last_status": "POSSIBLY_AVAILABLE",
+  "last_ok_check_at": "2026-12-15T11:52:32+00:00",
+  "last_status": "UNAVAILABLE",
   "pending": {},
   "schema": 2
 }
